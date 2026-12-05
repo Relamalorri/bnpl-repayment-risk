@@ -1,0 +1,4 @@
+model,pr_auc,pr_auc_std,roc_auc,f1,precision,recall,accuracy
+XGBoost default (no imbalance handling),0.4311,,0.7002,0.3327,0.5462,0.2394,0.7622
+XGBoost + class weighting (tuned),0.4536,0.005,0.7169,0.5016,0.3668,0.7933,0.6094
+XGBoost + SMOTE (tuned),0.4503,0.0082,0.7132,0.3569,0.5982,0.2544,0.7728

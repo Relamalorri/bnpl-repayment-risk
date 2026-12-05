@@ -1,0 +1,3 @@
+model,imbalance_handling,selected,accuracy,precision,recall,f1,roc_auc,pr_auc,tn,fp,fn,tp
+XGBoost,Class weighting,True,0.6022,0.3616,0.791,0.4963,0.7113,0.4482,4062,3460,518,1960
+XGBoost,SMOTE,False,0.7743,0.603,0.2611,0.3644,0.7141,0.4548,7096,426,1831,647
