@@ -80,7 +80,7 @@ Test set (Class weighting): accuracy 0.602, precision 0.362, recall 0.791, F1 0.
 | Member | Responsibility |
 |--------|----------------|
 | Relam AlOrri | Preprocessing and main XGBoost model (01, 02a) |
-| Aldana Felemban | XGBoost analysis (03) |
+| Aldana Felemban | XGBoost analysis (02b) |
 | Raghad Eskandarani | Main Logistic Regression model (04) |
 | Jana Al-aseeri | Logistic Regression analysis (05) |
 | All | Comparison and paper (06) |
