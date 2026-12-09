@@ -1,0 +1,7 @@
+,precision,recall,f1-score,support
+Paid On Time,0.8907,0.5383,0.671,7522.0
+Late Payment,0.1976,0.4379,0.2723,1569.0
+Defaulted,0.2139,0.4653,0.293,909.0
+accuracy,0.5159,0.5159,0.5159,0.5159
+macro avg,0.4341,0.4805,0.4121,10000.0
+weighted avg,0.7204,0.5159,0.5741,10000.0

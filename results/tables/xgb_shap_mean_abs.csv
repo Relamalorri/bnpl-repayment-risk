@@ -1,0 +1,18 @@
+,mean_abs_shap
+Credit_Score,0.45249712
+Annual_Income,0.1681745
+Customer_Age,0.03232473
+Purchase_Amount,0.029136898
+Purchase_Category_Fashion,0.0057940423
+BNPL_Provider_Sezzle,0.002008304
+BNPL_Provider_Klarna,0.001990666
+Gender_Non-Binary,0.0018428211
+Purchase_Category_Beauty,0.0015565947
+BNPL_Provider_Afterpay,0.0014059434
+BNPL_Provider_Affirm,0.00087887404
+Purchase_Category_Travel,0.0007959668
+Purchase_Category_Groceries,0.0006988421
+Purchase_Category_Electronics,0.00067327736
+Purchase_Category_Home & Furniture,0.00059872074
+Gender_Male,0.00058393175
+Gender_Female,0.0005589659

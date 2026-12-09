@@ -1,0 +1,5 @@
+outcome,Customer_Age,Annual_Income,Credit_Score,Purchase_Amount,p_risk,count
+FN (missed risky),40.3,71985.9,712.2,689.6,0.4,510
+FP (false alarm),41.5,71492.7,449.4,562.0,0.6,3463
+TN,41.0,72715.0,718.8,547.2,0.3,4059
+TP (caught),40.4,62089.2,447.9,587.9,0.6,1968

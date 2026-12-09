@@ -1,0 +1,7 @@
+model,gender,n,recall,flagged_rate
+with Gender,Male,4792,0.802,0.549
+with Gender,Female,4836,0.786,0.537
+with Gender,Non-Binary,372,0.8,0.535
+without Gender,Male,4792,0.8,0.549
+without Gender,Female,4836,0.786,0.538
+without Gender,Non-Binary,372,0.79,0.54
