@@ -71,33 +71,26 @@ BEST_PARAMS = {"subsample": 0.8, "n_estimators": 100, "max_depth": 6, "learning_
 
 Test set (Class weighting): accuracy 0.602, precision 0.362, recall 0.791, F1 0.496, ROC-AUC 0.711, PR-AUC 0.448. Full table: `results/tables/xgb_results.csv`.
 
+## Best hyperparameters: Logistic Regression (03a)
+
+Selected imbalance handling: **Class weighting** (`class_weight = "balanced"`)
+
+| Hyperparameter | Value |
+|---|---|
+| `C` | 0.001 |
+| `penalty` | l2 |
+
+Tuned with GridSearchCV (12 combinations per imbalance strategy, 5-fold stratified CV, scoring = PR-AUC, `random_state=42`). Class weighting and SMOTE were compared. Other fixed settings: `solver="liblinear"`, `max_iter=1000`. Numeric features are scaled using StandardScaler inside the pipeline.
+
+```python
+BEST_PARAMS = {"C": 0.001, "penalty": "l2"}
+```
+
+Decision threshold: **0.46888623795907414**, selected to maximize F1 using training-only out-of-fold predictions.
+
+Test set (Class weighting, selected threshold): accuracy 0.608, precision 0.360, recall 0.753, F1 0.488, ROC-AUC 0.689, PR-AUC 0.388. Full table: `results/tables/logreg_results.csv`.
+
 ## Reproducibility
-
-### Logistic Regression (03a and 03b)
-
-Raghad's selected binary model uses `C=0.001`, `penalty="l2"`,
-`solver="liblinear"`, `class_weight="balanced"`, `max_iter=1000`, and
-`random_state=42`. Numeric features are scaled inside the pipeline.
-The decision threshold is **0.46888623795907414**, selected from training-only
-out-of-fold predictions. Main model tables and figures are saved as
-`results/tables/logreg_*.csv` and `results/figures/logreg_*.png`.
-
-Jana's executed `notebooks/03b_logreg_analysis.ipynb` reproduces the six exported
-binary metrics to four decimal places and includes coefficient/odds-ratio
-interpretation, Gender ablation, a three-class experiment, and failure profiles.
-Its outputs and environment manifest are in `results/jana_logreg/`.
-Run the notebook from the repository root to save results in that directory.
-It also supports loading the shared CSVs from the notebook directory or GitHub.
-The analysis was verified with **scikit-learn 1.5.2** (distinct from the shared
-requirements pin); for that exact run, install `scikit-learn==1.5.2` in a separate
-environment or fresh Colab runtime before importing sklearn. Consult
-`results/jana_logreg/run_manifest.json` for recorded library versions.
-
-Gender removal retains the same binary settings and threshold. The three-class
-side experiment uses `lbfgs` with the same C, L2 and balanced weighting, selecting
-the highest-probability class rather than applying the binary threshold.
-Removing Gender has negligible impact on LR performance; this alone does not
-establish fairness. All findings concern synthetic transactions.
 
 `random_state=42` for the split, CV, SMOTE and both models. Versions pinned in `requirements.txt`. All reported numbers and figures are saved to `results/`.
 
