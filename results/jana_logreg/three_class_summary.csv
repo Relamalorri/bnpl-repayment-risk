@@ -1,0 +1,2 @@
+accuracy,macro_f1,weighted_f1,macro_roc_auc_ovr,macro_average_precision_ovr
+0.5379,0.3876945099230562,0.5898587528959645,0.6643681228502191,0.4066480799279146

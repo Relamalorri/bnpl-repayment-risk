@@ -1,0 +1,24 @@
+Jana's Logistic Regression analysis
+
+1. Upload 03b_logreg_analysis.ipynb to Google Colab.
+2. Use Runtime > Run all. It loads the team's shared CSVs from GitHub if no
+   local data/processed/train.csv and test.csv (or CSVs beside the notebook) exist.
+3. Read the explanation before each cell and inspect the output after it.
+4. Results are written to results/jana_logreg/. Download these before ending
+   a Colab session. Save the executed notebook to notebooks/ in the team repo.
+
+Sections:
+1 reproduces Raghad's model and compares with her rounded exported metrics.
+2 explains numerical effects and valid categorical odds-ratio contrasts.
+3 removes Gender at the same decision threshold and reports group metrics.
+4 predicts all three repayment classes using multinomial logistic regression.
+5 exports all misclassified profiles, illustrative cases, and error rates.
+6 generates a short numerical summary and a reproducibility manifest.
+
+Do not tune settings using these test outputs. The binary threshold is inherited
+from Raghad's training-only procedure. Three-class predictions use argmax.
+Reference [8] verification and coordination of the XGBoost ablation are separate
+tasks; this notebook does not claim to complete them.
+
+Local dependencies: numpy, pandas, scikit-learn, matplotlib, IPython.
+Use the generated run_manifest.json to record the versions of an executed run.

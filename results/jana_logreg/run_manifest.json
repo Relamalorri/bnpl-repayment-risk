@@ -1,0 +1,20 @@
+{
+  "python": "3.12.16",
+  "sklearn": "1.5.2",
+  "pandas": "3.1.2",
+  "numpy": "2.5.5",
+  "threshold": 0.46888623795907414,
+  "binary_settings": {
+    "C": 0.001,
+    "penalty": "l2",
+    "solver": "liblinear",
+    "class_weight": "balanced",
+    "max_iter": 1000,
+    "random_state": 42
+  },
+  "multiclass_change": "solver=lbfgs; argmax predictions",
+  "dataframe_sha256": {
+    "train": "37ef8d729472cc8bf1a090d489033a5324d8f34ff6e30a631e84f830bc4eaa49",
+    "test": "2f4bb0ef9ec69aedf7c1a8955e9c6b45d01103abd787141408b1fecba43e0ad8"
+  }
+}
