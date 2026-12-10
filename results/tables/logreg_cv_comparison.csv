@@ -1,0 +1,4 @@
+model,pr_auc,roc_auc,f1,precision,recall,accuracy
+Logistic Regression default,0.4055,0.6927,0.1386,0.5365,0.0797,0.7548
+Class Weighting,0.4026,0.6925,0.4849,0.375,0.686,0.6389
+SMOTE,0.4025,0.6924,0.4845,0.3753,0.6832,0.6397

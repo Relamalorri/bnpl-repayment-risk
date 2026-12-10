@@ -1,0 +1,4 @@
+model,imbalance_handling,threshold,selected,accuracy,precision,recall,f1,roc_auc,pr_auc,tn,fp,fn,tp
+Logistic Regression,Class Weighting,0.5,False,0.6361,0.3733,0.6905,0.4846,0.6889,0.3882,4650,2872,767,1711
+Logistic Regression,SMOTE,0.5,False,0.6379,0.3742,0.686,0.4843,0.689,0.3883,4679,2843,778,1700
+Logistic Regression,Class Weighting,0.4689,True,0.6076,0.3604,0.7534,0.4876,0.6889,0.3882,4209,3313,611,1867
